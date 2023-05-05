@@ -1,8 +1,4 @@
-# Circuit Block Diagram
-
-![Circuit block diagram](./images/Diagrama de bloques.png)
-
-## Table of circuit parts
+# Table of circuit parts
 
 |ID|Name                 	|Description(use)                     |
 |--|----------------------------|-------------------------------------|
